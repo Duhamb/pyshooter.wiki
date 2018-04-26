@@ -48,14 +48,13 @@ Create the light effect of the game. The original intention of this class was im
 - **Menu.py:** 
 Get all input of the player before the game start. It's has a bigger importance in multiplayer mode because assign the player as server or client.
 
-ObjectsController.py
-Player.py
-Powerup.py
-Projectile.py
-Sound.py
-Statistics.py
-Weapon.py
-
+- **ObjectsController.py:**
+- **Player.py:**
+- **Powerup.py:**
+- **Projectile.py:**
+- **Sound.py:**
+- **Statistics.py:**
+- **Weapon.py:**
 - **pyshooterClient.py:**
 
 - **NetworkServer.py:**
