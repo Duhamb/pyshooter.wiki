@@ -47,5 +47,6 @@ Some powerups will appear in the scenario. Get them to recover life, ammo or get
 * **Reload:** R;
 * **Aim:** move cursor;
 * **Change Weapon:** 1, 2 and 3;
+* **Esc:** allows cursor mouse move out of the window
 
 
