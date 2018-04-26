@@ -22,6 +22,27 @@ The player and zombie sprites used in the game was available in [Open Game Art](
 * [Player sprite](https://opengameart.org/content/animated-top-down-survivor-player)
 * [Zombie sprite](https://opengameart.org/content/animated-top-down-zombie)
 
+## Classes
+
+Aim.py
+Animation.py
+Background.py
+Bot.py
+Collider.py
+ExtendedGroup.py
+Light.py
+Menu.py
+NetworkServer.py
+NetworkSettings.py
+ObjectsController.py
+Player.py
+Powerup.py
+Projectile.py
+Sound.py
+Statistics.py
+Weapon.py
+pyshooterClient.py
+
 ## Problems and solutions
 
 As was expected, some problems was found in the development and required some creativity to solve. Maybe the solutions mentioned below are not the best, but fits well.
