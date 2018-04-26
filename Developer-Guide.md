@@ -34,8 +34,5 @@ As was expected, some problems was found in the development and required some cr
  
 2. The scenario used in the game has dimensions of 9863x9780px and rotates every frame. So, rotate the entire image is almost impossible because of its size. The solution implemented for this was crop the visible part of the scenario image at that moment, blit it on a small surface (600x600px) and then rotate this smaller surface. See the code [here](https://github.com/Duhamb/pyshooter/blob/5f3937ac97252cfa77dcb7d9aa71c9174a0e5a3a/Code/Background.py#L57).
 
-
-3.
-4.
-
+3. The server code used in multiplayer mode receives all informations from objects by calling get_server_info() method of each one. However, do this for bullets in not a good idea because could overload the server. So, the only information passed to server is a flag is_shooting. The host knows that if a player is shooting, then it should draw the bullets. To scoring purposes, each bullet is assigned with the correct player name.
 
