@@ -42,8 +42,11 @@ This class represents the collider of each object. Is used by Background.py and 
 - **ExtendedGroup.py:**
 Is a extension of sprite group. Originally, sprite group use rect and image of a sprite to draw. However, the player has two images and two rects used to draw. So, it was necessary override the draw method of sprite group making it use the custom draw method implemented on sprite inherited class.
 
-Light.py
-Menu.py
+- **Light.py:**
+Create the light effect of the game. The original intention of this class was implement the [sight and light](http://ncase.me/sight-and-light/) effect, but the first tests showed a performance lost because of it. So, the light is fixed and has a circle format.
+
+- **Menu.py:** 
+
 NetworkServer.py
 NetworkSettings.py
 ObjectsController.py
