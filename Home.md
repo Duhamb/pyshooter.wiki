@@ -5,7 +5,7 @@
 
 ## What is PyShooter?
 
-PyShooter is a Top-Down Shooter game developed in python language using Pygame library. It was made as part of the Oriented Objects Programming class at Instituto Tecnológico de Aeronáutica (ITA).
+PyShooter is a Top-Down Shooter game developed in python language using Pygame library. It was made as part of the Object-Oriented Programming class at Instituto Tecnológico de Aeronáutica (ITA).
 
 ## Guides
 
