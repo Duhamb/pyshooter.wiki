@@ -26,7 +26,12 @@ The player and zombie sprites used in the game was available in [Open Game Art](
 
 As was expected, some problems was found in the development and required some creativity to solve. Maybe the solutions mentioned below are not the best, but fits well.
 
-1. The sprite center of player and zombies isn't the image center and the pygame rotate function rotates the image around the center. The consequence of this is a player "sliding" around the image center, what is not desired. Two solutions for this was implemented. The first one was appropriate for rifle, shotgun and all zombie sprites because the center doesn't change. Based on that, is possible measure the distance between the sprite and image center, considering this in rotation using pygame.math.Vector2.
+1. The sprite center of player and zombies isn't the image center and the pygame rotate function rotates the image around the center. The consequence of this is a player "sliding" around the image center, what is not desired. Two solutions for this was implemented. 
+
+   The first one was appropriate for rifle, shotgun and all zombie sprites because the center doesn't change. Based on that, is possible measure the distance between the sprite and image center, considering this in rotation using pygame.math.Vector2.
+
+   The second solution is more brute-force. Consist in create new images that fix the center position. This is easy to do when there are few images, but is difficult when there are a lot of them. So, a auxiliary tool was developed to solve this problem. It receives some parameters and apply the changes to all images of a sprite.
+ 
 2.
 3.
 4.
