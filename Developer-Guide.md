@@ -66,7 +66,7 @@ Get all input of the player before the game start. It's has a bigger importance 
 
 ## Problems and solutions
 
-As was expected, some problems was found in the development and required some creativity to solve. Maybe the solutions mentioned below are not the best, but fits well.
+As was expected, some problems was found in the development and required some creativity to solve. Maybe the solutions mentioned below are not the best, but works well.
 
 1. The sprite center of player and zombies isn't the image center and the pygame rotate function rotates the image around the center. The consequence of this is a player "sliding" around the image center, what is not desired. Two solutions for this was implemented. 
 
