@@ -6,9 +6,9 @@ PyShooter is a Top-Down Shooter game developed in python language using Pygame l
 
 ## Guides
 
-* Player guide
+* [Player guide](https://github.com/Duhamb/pyshooter/wiki/Player-Guide)
 
-* Developer guide
+* [Developer guide](https://github.com/Duhamb/pyshooter/wiki/Developer-Guide)
 
 ## Authors
 
