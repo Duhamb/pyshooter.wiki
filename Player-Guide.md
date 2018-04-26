@@ -46,6 +46,6 @@ Some powerups will appear in the scenario. Get them to recover life, ammo or get
 * **Shoot:** mouse left click;
 * **Reload:** R;
 * **Aim:** move cursor;
-* **Change Weapon:** 1,2 and 3;
+* **Change Weapon:** 1, 2 and 3;
 
 
