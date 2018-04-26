@@ -32,7 +32,7 @@ As was expected, some problems was found in the development and required some cr
 
    The second solution is more brute-force. Consist in create new images that fix the center position. This is easy to do when there are few images, but is difficult when there are a lot of them. So, a auxiliary tool was developed to solve this problem. It receives some parameters and apply the changes to all images of a sprite, saving them after this process. 
  
-2.
+2. The scenario used in the game has dimensions of 9863x9780px and rotates every frame. So, rotate the entire image is almost impossible because is too big. The solution implemented for this is crop the visible area at that moment, blit it on a small surface (600x600px) and then rotate this smaller surface. 
 
 
 3.
