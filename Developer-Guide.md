@@ -34,9 +34,14 @@ Load all sprites for player and zombie.
 Keeps all information about the scenario. Control the rotation and have information about the coordinates for objects positioning. Also, has a group of colliders defining where player is allowed to move.
 
 - **Bot.py:**
+This class has all information about zombies and, most important, the logic to follow the player. In this moment, it has no AI and each zombie follow the nearest player.
 
-Collider.py
-ExtendedGroup.py
+- **Collider.py:** 
+This class represents the collider of each object. Is used by Background.py and Bot.py and the difference between the collider and a rect is the coordinates. A rect is based on screen coordinates and a collider is based on image coordinate (the topleft position is (0,0)).
+
+- **ExtendedGroup.py:**
+Is a extension of sprite group. Originally, sprite group use rect and image of a sprite to draw. However, the player has two images and two rects used to draw. So, it was necessary override the draw method of sprite group making it use the custom draw method implemented on sprite inherited class.
+
 Light.py
 Menu.py
 NetworkServer.py
