@@ -24,9 +24,15 @@ The player and zombie sprites used in the game was available in [Open Game Art](
 
 ## Classes
 
-Aim.py
-Animation.py
-Background.py
+- Aim.py
+Used to keep mouse at right position. Also, is responsible to control if mouse is focused on window.
+
+- Animation.py
+Load all sprites for player and zombie. 
+
+- Background.py
+Keeps all information about the scenario. Control the rotation and have information about the coordinates for objects positioning. Also, has a group of colliders defining where player is allowed to move.
+
 Bot.py
 Collider.py
 ExtendedGroup.py
