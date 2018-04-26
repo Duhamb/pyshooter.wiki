@@ -1,4 +1,4 @@
-![alt text](https://github.com/Duhamb/pyshooter/blob/master/Assets/Images/screenshot_readme.png "Pyshooter")
+![alt text](https://github.com/Duhamb/pyshooter/blob/master/screenshots/pyshooter_name.png "Pyshooter")
 
 ## What is PyShooter?
 
@@ -9,6 +9,8 @@ PyShooter is a Top-Down Shooter game developed in python language using Pygame l
 * [Player guide](https://github.com/Duhamb/pyshooter/wiki/Player-Guide)
 
 * [Developer guide](https://github.com/Duhamb/pyshooter/wiki/Developer-Guide)
+
+![alt text](https://github.com/Duhamb/pyshooter/blob/master/screenshots/singleplayer.png "Pyshooter")
 
 ## Authors
 
