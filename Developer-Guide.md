@@ -30,9 +30,11 @@ As was expected, some problems was found in the development and required some cr
 
    The first one was appropriate for rifle, shotgun and all zombie sprites because the center doesn't change. Based on that, is possible measure the distance between the sprite and image center, considering this in rotation using pygame.math.Vector2.
 
-   The second solution is more brute-force. Consist in create new images that fix the center position. This is easy to do when there are few images, but is difficult when there are a lot of them. So, a auxiliary tool was developed to solve this problem. It receives some parameters and apply the changes to all images of a sprite.
+   The second solution is more brute-force. Consist in create new images that fix the center position. This is easy to do when there are few images, but is difficult when there are a lot of them. So, a auxiliary tool was developed to solve this problem. It receives some parameters and apply the changes to all images of a sprite, saving them after this process. 
  
 2.
+
+
 3.
 4.
 
