@@ -24,6 +24,9 @@ The player and zombie sprites used in the game was available in [Open Game Art](
 
 ## Classes
 
+- **pyshooter.py:""
+The main class of the game and responsible for manage the game loop. In this class all initial objects are instantiated and updated.
+
 - **Aim.py:**
 Used to keep mouse at right position. Also, is responsible to control if mouse is focused on window.
 
