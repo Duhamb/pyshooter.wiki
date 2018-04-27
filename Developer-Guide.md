@@ -73,10 +73,10 @@ Contains all information showed on the screen and is updated in each frame.
 Manage the player weapon, what includes ammo, type and sound.
 
 - **pyshooterClient.py:**
-Client Side: Receive and send to server. 
+Client Side Receive and send to server. 
 
 - **NetworkServer.py:**
-Server Side: Synchronize and share information to all clients.
+Server Side Synchronize and share information to all clients.
 
 - **NetworkSettings.py:**
 Server general configuration.
