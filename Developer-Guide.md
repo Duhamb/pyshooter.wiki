@@ -34,7 +34,7 @@ Used to keep mouse at right position. Also, is responsible to control if mouse i
 Load all sprites for player and zombie. 
 
 - **Background.py:**
-Keeps all information about the scenario. Control the rotation and have information about the coordinates for objects positioning. Also, has a group of colliders defining where player is allowed to move.
+Keeps all information about the scenario. Control the rotation and have information about the coordinates for objects positioning. All objects has positions defined in relation to coordinates defined in this class. Also, has a group of colliders defining where player is allowed to move.
 
 - **Bot.py:**
 This class has all information about zombies and, most important, the logic to follow the player. In this moment, it has no AI and each zombie follow the nearest player.
@@ -52,12 +52,26 @@ Create the light effect of the game. The original intention of this class was im
 Get all input of the player before the game start. It's has a bigger importance in multiplayer mode because assign the player as server or client.
 
 - **ObjectsController.py:**
+One of the most important classes implemented, is responsible for manage different behaviours between singleplayer and multiplayer mode, defining the spawn for zombies and powerups. 
+
 - **Player.py:**
+The bigger file implemented and represents a core to all other classes. The player has a fixed position on the screen, so Background is moved in relation to it.
+
 - **Powerup.py:**
+Create a powerup with the specified type in constructor parameter.
+
 - **Projectile.py:**
+Create a projectile and manage its move.
+
 - **Sound.py:**
+Load all sounds used by objects.
+
 - **Statistics.py:**
+Contains all information showed on the screen and is updated in each frame.
+
 - **Weapon.py:**
+Manage the player weapon, what includes ammo, type and sound.
+
 - **pyshooterClient.py:**
 
 - **NetworkServer.py:**
