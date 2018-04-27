@@ -78,6 +78,12 @@ Manage the player weapon, what includes ammo, type and sound.
 
 - **NetworkSettings.py:**
 
+## Helpers
+
+Two types of helpers was implemented. The first one is used in every execution of the game and is basically like a library. The helpers.py file has some crucial functions used by every object and maybe one of the most important functions in this file are the coordinates conversions between scenario, screen and image. Other helper is the constants.py file and has all settings like the colliders, colors, positions and screen size.
+
+The other type of helpers was developed to facilitate some jobs. The first one is the visualRects.py and allows the collider definition using a graphical interface.  
+
 ## Problems and solutions
 
 As was expected, some problems was found in the development and required some creativity to solve. Maybe the solutions mentioned below are not the best, but works well.
