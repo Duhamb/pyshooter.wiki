@@ -12,7 +12,7 @@ It is necessary download the python interpreter and pygame library. See the link
 Some of the features used in the game was available as libraries in [pygame.org](pygame.org). They were adapted for this project, but the original is available in the links below:
 
 * [Mastermind](https://www.pygame.org/project/859)
-* TextBox
+* [TextBox](https://github.com/Mekire/pygame-textbox)
 
 
 ## Assets
